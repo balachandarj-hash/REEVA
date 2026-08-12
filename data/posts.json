@@ -1,5 +1,131 @@
 [
   {
+    "slug": "ai-can-read-the-medical-record",
+    "title": "AI Can Read the Medical Record. But Who Verifies the Clinical Story?",
+    "excerpt": "Artificial intelligence can organize and search medical records faster than ever. The real advantage for PI firms may be combining technology with nurse-led clinical verification.",
+    "date": "2026-08-12",
+    "author": "REVVA Network",
+    "category": "Medical-Legal",
+    "image": "assets/ai-clinical-verification.jpg",
+    "imageAlt": "Legal nurse consultant reviewing medical records on a laptop in a professional office",
+    "body": [
+      { "type": "p", "text": "Artificial intelligence is moving rapidly into personal injury practice." },
+      { "type": "p", "text": "Medical chronologies can be generated faster. Thousands of pages can become searchable. Information that once required hours of manual review can sometimes be found in seconds." },
+      { "type": "p", "text": "That is meaningful progress." },
+      { "type": "p", "text": "But it creates a second question that PI firms should be asking:" },
+      { "type": "p", "text": "Who verifies what the technology found—and, just as importantly, what it missed?" },
+      { "type": "h2", "text": "Medical-record volume is not the same as clinical understanding" },
+      { "type": "p", "text": "Personal injury files can contain emergency department records, diagnostic imaging, therapy notes, specialist evaluations, prior medical history, medication changes, operative reports, billing information, and repeated follow-up encounters." },
+      { "type": "p", "text": "Software can help organize those records." },
+      { "type": "p", "text": "But the legal team ultimately needs something more than organization." },
+      { "type": "p", "text": "It needs to understand questions such as:" },
+      {
+        "type": "ul",
+        "items": [
+          "Did the patient’s symptoms evolve?",
+          "Are examination findings consistent across providers?",
+          "Was recommended treatment completed?",
+          "Is there a meaningful gap in care?",
+          "Did function change following the injury?",
+          "Does an imaging finding fit the broader clinical presentation?",
+          "Are there competing explanations or pre-existing conditions that require closer review?",
+          "Is something clinically important buried inside hundreds of pages?"
+        ]
+      },
+      { "type": "p", "text": "Those are not simply document-search questions." },
+      { "type": "p", "text": "They require context." },
+      {
+        "type": "image",
+        "src": "assets/medical-records-review.jpg",
+        "alt": "Organized medical case files and digital records prepared for clinical review"
+      },
+      { "type": "h2", "text": "Legal AI is getting better—and verification is becoming more important" },
+      { "type": "p", "text": "The American Bar Association’s 2026 guidance for plaintiff firms specifically identifies medical-record depth and the ability to identify and correct errors as important considerations when selecting AI tools." },
+      { "type": "p", "text": "The ABA also cautions that general-purpose AI systems are not necessarily designed around the longitudinal structure of a plaintiff case and recommends evaluating security, data-use policies, medical-record capabilities, workflow coverage, and review safeguards before relying on a product." },
+      { "type": "p", "text": "Separately, the ABA has highlighted how OCR technology is making scanned medical documents more searchable and usable by legal AI. That is a significant advancement because many PI files contain image-based PDFs and scanned documents that historically have been difficult to search." },
+      { "type": "p", "text": "But better extraction does not eliminate the need for interpretation." },
+      { "type": "p", "text": "It changes where human expertise should be concentrated." },
+      { "type": "h2", "text": "The strongest model may not be “human versus AI”" },
+      { "type": "p", "text": "The better question may be:" },
+      { "type": "p", "text": "What should technology do—and what should a qualified clinician verify?" },
+      { "type": "p", "text": "Technology is exceptionally useful for:" },
+      {
+        "type": "ul",
+        "items": [
+          "organizing high-volume information",
+          "searching large record sets",
+          "extracting dates",
+          "identifying terminology",
+          "creating preliminary timelines",
+          "accelerating repetitive review"
+        ]
+      },
+      { "type": "p", "text": "A nurse reviewing the same case can focus on a different layer:" },
+      { "type": "p", "text": "clinical coherence." },
+      { "type": "p", "text": "For example, an AI system might identify an MRI finding." },
+      { "type": "p", "text": "Clinical review asks:" },
+      {
+        "type": "ul",
+        "items": [
+          "What symptoms preceded it?",
+          "What physical findings accompanied it?",
+          "What did the treating provider conclude?",
+          "Did the treatment plan change afterward?",
+          "Was the recommendation completed?",
+          "Did the patient’s functional status improve, worsen, or remain unchanged?"
+        ]
+      },
+      { "type": "p", "text": "That is the difference between locating medical information and understanding its place in the patient’s clinical story." },
+      { "type": "h2", "text": "Why earlier clinical visibility matters" },
+      { "type": "p", "text": "Many vulnerabilities do not suddenly appear at demand or litigation." },
+      { "type": "p", "text": "They develop over time." },
+      {
+        "type": "ul",
+        "items": [
+          "An incomplete recommendation.",
+          "A treatment interruption.",
+          "A changing symptom pattern.",
+          "A prior condition that was never clearly distinguished from a post-injury change.",
+          "Conflicting documentation across providers.",
+          "A significant functional limitation mentioned once and never followed."
+        ]
+      },
+      { "type": "p", "text": "By the time an attorney discovers these issues deep into a case, the opportunity to clarify them may be substantially reduced." },
+      { "type": "p", "text": "That is why REVVA believes clinical intelligence is most useful before the file becomes a retrospective reconstruction exercise." },
+      { "type": "h2", "text": "Nurse-led clinical intelligence" },
+      { "type": "p", "text": "REVVA Network’s role is not to practice law, diagnose patients, or replace treating providers." },
+      { "type": "p", "text": "Our nurses support the legal team by helping make the medical side of a personal injury case more visible and understandable." },
+      { "type": "p", "text": "Depending on the case, that can include:" },
+      {
+        "type": "ul",
+        "items": [
+          "CINA™ — Comprehensive Initial Nurse Assessment: Establishing an early clinical and functional baseline.",
+          "Nurse Case Management: Maintaining clinical visibility as care progresses.",
+          "Medical Record Review: Evaluating records through a clinical—not merely administrative—lens.",
+          "Utilization Review: Reviewing medical necessity and utilization against recognized criteria where appropriate.",
+          "Legal Nurse Consulting and Life Care Planning support: Providing deeper medical-legal analysis when the case requires it."
+        ]
+      },
+      { "type": "p", "text": "The attorney controls legal strategy." },
+      { "type": "p", "text": "Treating professionals control medical treatment." },
+      { "type": "p", "text": "The nurse helps the legal team understand the clinical evidence connecting the two." },
+      { "type": "h2", "text": "The next competitive advantage may be verification" },
+      { "type": "p", "text": "Artificial intelligence is likely to become faster, more capable, and more deeply embedded in plaintiff practice." },
+      { "type": "p", "text": "That is not a reason to resist it." },
+      { "type": "p", "text": "It is a reason to become more deliberate about verification." },
+      { "type": "p", "text": "The firms that gain the greatest advantage may not be the firms that simply use the most AI." },
+      { "type": "p", "text": "They may be the firms that learn how to combine:" },
+      { "type": "p", "text": "technology + clinical expertise + accountable human review." },
+      { "type": "p", "text": "Because a medical record can tell you what was documented." },
+      { "type": "p", "text": "A clinical professional can help you understand what that documentation means within the larger case." },
+      { "type": "cta", "text": "REVVA Network — Personal Injury Legal Nurses. Risk Reduction | Early Insight | Visibility | Verification | Accountability." },
+      {
+        "type": "note",
+        "text": "Source note: This article’s legal-technology discussion is based on current American Bar Association guidance regarding AI for plaintiff firms and OCR-assisted legal document review. The clinical interpretation and REVVA positioning above are REVVA’s professional/marketing perspective and should not be read as ABA endorsement of REVVA or its services."
+      }
+    ]
+  },
+  {
     "slug": "why-early-nurse-assessment-matters",
     "title": "Why Early Nurse Assessment Matters in Personal Injury Cases",
     "excerpt": "A structured clinical baseline early in the case strengthens documentation, clarifies recovery barriers, and gives counsel a clearer view of what comes next.",

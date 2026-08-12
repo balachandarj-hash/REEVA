@@ -187,8 +187,10 @@
     .insights-header { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 42px; }
     .insights-header .section-title { margin-bottom: 0; }
     .insights-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
-    .insight-card { display: flex; flex-direction: column; gap: 12px; padding: 26px; border: 1px solid var(--line); background: var(--mist); transition: .2s ease; }
+    .insight-card { display: flex; flex-direction: column; gap: 12px; padding: 0; overflow: hidden; border: 1px solid var(--line); background: var(--mist); transition: .2s ease; }
     .insight-card:hover { border-color: var(--blue); transform: translateY(-4px); box-shadow: 0 12px 29px rgba(20, 50, 90, .09); }
+    .insight-card img { display: block; width: 100%; height: 160px; object-fit: cover; background: #e8eef4; }
+    .insight-card-content { display: flex; flex-direction: column; gap: 12px; padding: 22px 24px 24px; flex: 1; }
     .insight-card span { color: #8a96a8; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
     .insight-card h3 { margin: 0; font-family: "Manrope", sans-serif; font-size: 1.15rem; letter-spacing: -.03em; line-height: 1.3; }
     .insight-card p { margin: 0; color: var(--muted); font-size: .88rem; line-height: 1.65; flex: 1; }
@@ -291,7 +293,7 @@
       </div>
       <div class="nav-bar" id="primary-nav">
         <nav class="nav-links" aria-label="Primary navigation">
-          <a class="active" href="index.html">Home</a><a href="#services">Services</a><a href="#ecosystem">Who We Support</a><a href="#platform">The Platform</a><a href="blog.html">Blog</a>
+          <a class="active" href="index.html">Home</a><a href="#services">Services</a><a href="#ecosystem">Who We Support</a><a href="#platform">The Platform</a><a href="blog.html">News &amp; Updates</a>
         </nav>
         <a class="button" href="contact.html#inquiry-form">Request a Consultation <span class="button-arrow">→</span></a>
       </div>
@@ -370,33 +372,40 @@
       </div>
     </section>
 
-    <section class="insights" id="blog">
+    <section class="insights" id="news">
       <div class="container">
         <div class="insights-header">
           <div>
-            <div class="eyebrow">Blog</div>
-            <h2 class="section-title">Insights for the personal-injury ecosystem.</h2>
+            <div class="eyebrow">News &amp; Updates</div>
+            <h2 class="section-title">News and updates for the personal-injury ecosystem.</h2>
           </div>
-          <a class="button" href="blog.html">View all posts <span class="button-arrow">→</span></a>
+          <a class="button" href="blog.html">View all updates <span class="button-arrow">→</span></a>
         </div>
         <div class="insights-grid">
+          <a class="insight-card" href="blog.html?post=ai-can-read-the-medical-record">
+            <img src="assets/ai-clinical-verification.jpg" alt="Legal nurse reviewing medical records with clinical verification focus" />
+            <div class="insight-card-content">
+              <span>Medical-Legal</span>
+              <h3>AI Can Read the Medical Record. But Who Verifies the Clinical Story?</h3>
+              <p>Technology can organize and search records faster. Nurse-led verification helps firms understand what the documentation means.</p>
+              <em>Read update →</em>
+            </div>
+          </a>
           <a class="insight-card" href="blog.html?post=why-early-nurse-assessment-matters">
-            <span>Clinical Insight</span>
-            <h3>Why Early Nurse Assessment Matters in Personal Injury Cases</h3>
-            <p>A structured clinical baseline early in the case strengthens documentation and clarifies recovery barriers.</p>
-            <em>Read article →</em>
+            <div class="insight-card-content">
+              <span>Clinical Insight</span>
+              <h3>Why Early Nurse Assessment Matters in Personal Injury Cases</h3>
+              <p>A structured clinical baseline early in the case strengthens documentation and clarifies recovery barriers.</p>
+              <em>Read update →</em>
+            </div>
           </a>
           <a class="insight-card" href="blog.html?post=medical-record-chronologies-for-counsel">
-            <span>Medical-Legal</span>
-            <h3>How Medical Record Chronologies Support Stronger Case Strategy</h3>
-            <p>Organized records and clear treatment timelines help counsel identify gaps and clinical facts that matter.</p>
-            <em>Read article →</em>
-          </a>
-          <a class="insight-card" href="blog.html?post=coordinating-care-across-the-pi-ecosystem">
-            <span>Care Coordination</span>
-            <h3>Coordinating Care Across the Personal-Injury Ecosystem</h3>
-            <p>Shared visibility and follow-through keep the clinical journey moving for patients and stakeholders.</p>
-            <em>Read article →</em>
+            <div class="insight-card-content">
+              <span>Medical-Legal</span>
+              <h3>How Medical Record Chronologies Support Stronger Case Strategy</h3>
+              <p>Organized records and clear treatment timelines help counsel identify gaps and clinical facts that matter.</p>
+              <em>Read update →</em>
+            </div>
           </a>
         </div>
       </div>
