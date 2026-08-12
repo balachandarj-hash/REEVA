@@ -183,6 +183,16 @@
     .contact-panel p { margin: 0 0 28px; color: #bdcbe0; line-height: 1.7; }
     .contact-panel .button { background: white; color: var(--ink); }
     .contact-panel .button:hover { background: #cfe1ff; }
+    .insights { padding: 105px 0; background: white; }
+    .insights-header { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 42px; }
+    .insights-header .section-title { margin-bottom: 0; }
+    .insights-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
+    .insight-card { display: flex; flex-direction: column; gap: 12px; padding: 26px; border: 1px solid var(--line); background: var(--mist); transition: .2s ease; }
+    .insight-card:hover { border-color: var(--blue); transform: translateY(-4px); box-shadow: 0 12px 29px rgba(20, 50, 90, .09); }
+    .insight-card span { color: #8a96a8; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .insight-card h3 { margin: 0; font-family: "Manrope", sans-serif; font-size: 1.15rem; letter-spacing: -.03em; line-height: 1.3; }
+    .insight-card p { margin: 0; color: var(--muted); font-size: .88rem; line-height: 1.65; flex: 1; }
+    .insight-card em { color: var(--blue); font-style: normal; font-weight: 700; font-size: .86rem; }
     footer { padding: 28px 0; background: var(--ink); color: #a9b8ce; font-size: .75rem; }
     .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; }.footer-inner strong { color: white; letter-spacing: .1em; }
 
@@ -245,6 +255,8 @@
       .future-grid { gap: 18px; }
       .hero-grid, .ecosystem-grid, .future-grid, .contact-grid { grid-template-columns: 1fr; gap: 45px; }
       .hero-grid { gap: 28px; }
+      .insights-grid { grid-template-columns: 1fr 1fr; }
+      .insights-header { align-items: start; flex-direction: column; }
     }
     @media (max-width: 560px) {
       .container { width: min(100% - 32px, 1140px); }
@@ -256,7 +268,7 @@
       .hero h1 { font-size: 2.35rem; }
       .hero-buttons { align-items: flex-start; flex-direction: column; }
       .service-header .section-title { white-space: normal; }
-      .service-grid { grid-template-columns: 1fr; }
+      .service-grid, .insights-grid { grid-template-columns: 1fr; }
       .service-card { min-height: auto; }
       .service-num { margin-bottom: 29px; }
       .stakeholder-list { grid-template-columns: 1fr; }
@@ -279,7 +291,7 @@
       </div>
       <div class="nav-bar" id="primary-nav">
         <nav class="nav-links" aria-label="Primary navigation">
-          <a class="active" href="index.html">Home</a><a href="#services">Services</a><a href="#ecosystem">Who We Support</a><a href="#platform">The Platform</a>
+          <a class="active" href="index.html">Home</a><a href="#services">Services</a><a href="#ecosystem">Who We Support</a><a href="#platform">The Platform</a><a href="blog.html">Blog</a>
         </nav>
         <a class="button" href="contact.html#inquiry-form">Request a Consultation <span class="button-arrow">→</span></a>
       </div>
@@ -354,6 +366,38 @@
           <p>Personal-injury cases are often managed through disconnected offices, delayed records, manual follow-up, fragmented communication, and limited clinical visibility. REVVA is building the infrastructure to connect those moving parts.</p>
           <p>The REVVA platform will bring together clinical oversight, appointments, medical records, case timelines, patient navigation, evidence-based review, treatment verification, utilization review, and stakeholder communication within one coordinated environment.</p>
           <a class="button" href="contact.html">Speak With REVVA <span class="button-arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="insights" id="blog">
+      <div class="container">
+        <div class="insights-header">
+          <div>
+            <div class="eyebrow">Blog</div>
+            <h2 class="section-title">Insights for the personal-injury ecosystem.</h2>
+          </div>
+          <a class="button" href="blog.html">View all posts <span class="button-arrow">→</span></a>
+        </div>
+        <div class="insights-grid">
+          <a class="insight-card" href="blog.html?post=why-early-nurse-assessment-matters">
+            <span>Clinical Insight</span>
+            <h3>Why Early Nurse Assessment Matters in Personal Injury Cases</h3>
+            <p>A structured clinical baseline early in the case strengthens documentation and clarifies recovery barriers.</p>
+            <em>Read article →</em>
+          </a>
+          <a class="insight-card" href="blog.html?post=medical-record-chronologies-for-counsel">
+            <span>Medical-Legal</span>
+            <h3>How Medical Record Chronologies Support Stronger Case Strategy</h3>
+            <p>Organized records and clear treatment timelines help counsel identify gaps and clinical facts that matter.</p>
+            <em>Read article →</em>
+          </a>
+          <a class="insight-card" href="blog.html?post=coordinating-care-across-the-pi-ecosystem">
+            <span>Care Coordination</span>
+            <h3>Coordinating Care Across the Personal-Injury Ecosystem</h3>
+            <p>Shared visibility and follow-through keep the clinical journey moving for patients and stakeholders.</p>
+            <em>Read article →</em>
+          </a>
         </div>
       </div>
     </section>
