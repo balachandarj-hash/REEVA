@@ -3,34 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>REVVA Network | Intelligent Clinical &amp; Medical-Legal Support for Personal Injury</title>
-  <meta name="description" content="REVVA Network provides intelligent, evidence-based clinical and medical-legal support for personal injury — improving visibility, strengthening medical evidence, and coordinating care throughout the life of a case." />
-  <meta name="keywords" content="REVVA Network, personal injury, legal nurse consulting, nurse case management, medical record review, CINA, medical-legal services" />
-  <link rel="canonical" href="https://revvanetwork.com/" />
-  <link rel="icon" href="assets/favicon.png" type="image/png" />
-  <link rel="apple-touch-icon" href="assets/favicon.png" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="REVVA Network" />
-  <meta property="og:title" content="REVVA Network | Protecting Outcomes" />
-  <meta property="og:description" content="Intelligent, evidence-based clinical and medical-legal support for personal injury cases. Risk Reduction, Early Insight, Visibility, Verification, and Accountability." />
-  <meta property="og:url" content="https://revvanetwork.com/" />
-  <meta property="og:image" content="https://revvanetwork.com/assets/revva-logo.png" />
-  <meta property="og:image:secure_url" content="https://revvanetwork.com/assets/revva-logo.png" />
-  <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:width" content="1024" />
-  <meta property="og:image:height" content="358" />
-  <meta property="og:image:alt" content="REVVA Network logo" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="REVVA Network | Protecting Outcomes" />
-  <meta name="twitter:description" content="Intelligent, evidence-based clinical and medical-legal support for personal injury cases." />
-  <meta name="twitter:image" content="https://revvanetwork.com/assets/revva-logo.png" />
-  <meta name="twitter:image:alt" content="REVVA Network logo" />
-
+  <title>REVVA Network | Protect the Medical Foundation of Every Case</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --ink: #061a3b;
@@ -43,426 +19,704 @@
       --mist: #f3f7fa;
       --line: #dce5eb;
       --muted: #65748a;
-      --white: #fff;
+      --white: #ffffff;
     }
-    * { box-sizing: border-box; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { margin: 0; color: var(--ink); background: var(--white); font-family: "DM Sans", sans-serif; }
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4 { font-family: 'Manrope', system-ui, sans-serif; font-weight: 700; line-height: 1.2; }
     a { color: inherit; text-decoration: none; }
-    .container { width: min(1140px, calc(100% - 48px)); margin: 0 auto; }
-    .eyebrow { display: flex; align-items: center; gap: 10px; color: var(--blue); font-size: .73rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-    .eyebrow::before { content: ""; width: 28px; height: 2px; background: currentColor; }
-    .button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 50px; padding: 0 23px; border: 1px solid transparent; background: var(--blue); color: #fff; font-size: .88rem; font-weight: 700; transition: .2s ease; cursor: pointer; }
-    .button:hover { background: var(--ink); transform: translateY(-2px); }
-    .button-arrow { font-size: 1.15rem; line-height: 1; }
+    img { max-width: 100%; display: block; }
 
-    header { padding: 22px 0 18px; border-bottom: 1px solid rgba(6, 26, 59, .09); position: relative; z-index: 50; }
-    .nav { display: flex; flex-direction: column; align-items: center; width: 100%; gap: 16px; }
-    .nav-top { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; }
-    .brand { display: inline-flex; align-items: center; justify-content: center; }
-    .brand-logo { display: block; height: 110px; width: auto; max-width: min(560px, 92vw); object-fit: contain; }
-    .menu-toggle {
-      display: none;
-      position: absolute;
-      right: 0;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 44px;
-      height: 44px;
-      padding: 0;
-      border: 1px solid var(--line);
-      background: white;
-      cursor: pointer;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 5px;
-    }
-    .menu-toggle span {
-      display: block;
-      width: 18px;
-      height: 2px;
-      background: var(--ink);
-      transition: .2s ease;
-    }
-    .menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
-    .menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-    .nav-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 18px 28px; width: 100%; }
-    .nav-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 18px 28px; color: #32435e; font-size: .82rem; font-weight: 600; }
-    .nav-links a:hover, .nav-links a.active { color: var(--blue); }
-    .nav .button { min-height: 42px; padding: 0 18px; }
+    .container { width: min(1120px, 92%); margin: 0 auto; }
 
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 0; gap: 24px;
+    }
+    .logo img { height: 48px; width: auto; }
+    nav { display: flex; align-items: center; gap: 28px; }
+    nav a { font-size: 15px; font-weight: 500; color: var(--ink); opacity: 0.85; transition: opacity .15s; }
+    nav a:hover, nav a.active { opacity: 1; color: var(--blue); }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--blue); color: white !important;
+      padding: 11px 20px; border-radius: 8px;
+      font-weight: 600; font-size: 14px;
+      transition: background .15s, transform .15s;
+      border: none; cursor: pointer;
+    }
+    .btn:hover { background: var(--ink-light); transform: translateY(-1px); }
+    .btn-outline {
+      background: transparent; color: var(--blue) !important;
+      border: 1.5px solid var(--blue);
+    }
+    .btn-outline:hover { background: var(--blue); color: white !important; }
+    .btn-lg { padding: 14px 26px; font-size: 15px; }
+
+    .menu-toggle { display: none; background: none; border: none; font-size: 24px; cursor: pointer; color: var(--ink); }
+
+    /* Hero */
     .hero {
+      padding: 72px 0 80px;
+      background: linear-gradient(180deg, #f7fafc 0%, #ffffff 100%);
       position: relative;
       overflow: hidden;
-      min-height: 640px;
-      padding: 104px 0 96px;
-      background: #0a1f42;
     }
-    .hero-media {
-      position: absolute;
-      inset: 0;
-      z-index: 0;
+    .hero-grid {
+      display: grid; grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px; align-items: center;
     }
-    .hero-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      display: block;
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 13px; font-weight: 600; letter-spacing: 0.04em;
+      text-transform: uppercase; color: var(--blue); margin-bottom: 16px;
     }
-    .hero-media::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        linear-gradient(90deg, rgba(248, 251, 253, .97) 0%, rgba(248, 251, 253, .92) 38%, rgba(248, 251, 253, .55) 58%, rgba(6, 26, 59, .18) 100%),
-        linear-gradient(180deg, rgba(248, 251, 253, .35) 0%, transparent 28%, transparent 72%, rgba(6, 26, 59, .2) 100%);
+    .eyebrow::before { content: ''; width: 28px; height: 2px; background: var(--blue); }
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.2vw, 3.15rem);
+      color: var(--ink); margin-bottom: 18px; letter-spacing: -0.02em;
     }
-    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.05fr .95fr; gap: 70px; align-items: center; min-height: 525px; }
-    .hero h1 { max-width: 670px; margin: 19px 0 22px; font-family: "Manrope", sans-serif; font-size: clamp(2.65rem, 5vw, 4.55rem); font-weight: 700; letter-spacing: -.055em; line-height: 1.06; }
-    .hero h1 em { color: var(--blue); font-style: normal; }
-    .hero p { max-width: 615px; margin: 0 0 30px; color: #53647c; font-size: 1.04rem; line-height: 1.75; }
-    .hero-buttons { display: flex; gap: 14px; align-items: center; }
-    .hero-link { padding: 15px 5px; color: var(--ink-light); font-size: .86rem; font-weight: 700; }
-    .hero-link span { margin-left: 6px; color: var(--blue); }
-    .hero-panel { position: relative; width: 100%; max-width: 390px; justify-self: end; padding: 31px; background: rgba(6, 26, 59, .92); color: white; backdrop-filter: blur(6px); }
-    .hero-panel::before { content: ""; position: absolute; top: -12px; right: 28px; width: 62px; height: 4px; background: var(--lime); }
-    .panel-label { color: #a9c5fa; font-size: .68rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-    .hero-panel h2 { margin: 19px 0 24px; font-family: "Manrope", sans-serif; font-size: 1.78rem; line-height: 1.24; letter-spacing: -.035em; }
-    .panel-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid rgba(255,255,255,.16); }
-    .panel-list li { display: flex; justify-content: space-between; padding: 13px 0; border-bottom: 1px solid rgba(255,255,255,.16); color: #dce8fb; font-size: .84rem; }
-    .panel-list span { color: var(--aqua); font-weight: 700; }
+    .hero h1 span { color: var(--blue); }
+    .hero-lead {
+      font-size: 1.125rem; color: var(--muted); max-width: 520px;
+      margin-bottom: 28px; line-height: 1.65;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 36px; }
+    .hero-stats {
+      display: flex; gap: 28px; padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    .hero-stat strong { display: block; font-size: 1.35rem; color: var(--ink); }
+    .hero-stat span { font-size: 13px; color: var(--muted); }
 
-    section { padding: 105px 0; }
-    .section-title { max-width: 720px; margin: 16px 0 14px; font-family: "Manrope", sans-serif; font-size: clamp(2rem, 3.6vw, 3.15rem); line-height: 1.14; letter-spacing: -.05em; }
-    .section-intro { max-width: 650px; margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.75; }
-    .services { background: var(--mist); }
-    .service-header { margin-bottom: 42px; }
-    .service-header .section-title { max-width: none; margin: 0; white-space: nowrap; font-size: clamp(1.55rem, 2.6vw, 2.35rem); }
-    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
-    .service-card { min-height: auto; padding: 26px; background: #fff; border: 1px solid #e4ebf0; transition: .2s ease; }
-    .service-card:hover { border-color: var(--blue); box-shadow: 0 12px 29px rgba(20, 50, 90, .09); transform: translateY(-4px); }
-    .service-num { display: block; margin-bottom: 22px; color: #9aacbd; font-family: "Manrope", sans-serif; font-size: .75rem; font-weight: 800; letter-spacing: .1em; }
-    .service-card h3 { margin: 0 0 12px; font-family: "Manrope", sans-serif; font-size: 1.12rem; letter-spacing: -.03em; line-height: 1.3; }
-    .service-card p { margin: 0; color: #65748a; font-size: .86rem; line-height: 1.67; }
+    .hero-card {
+      background: var(--ink);
+      color: white;
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 50px rgba(6,26,59,0.18);
+    }
+    .hero-card .label { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--aqua); margin-bottom: 12px; }
+    .hero-card h3 { font-size: 1.35rem; margin-bottom: 18px; color: white; }
+    .hero-card ul { list-style: none; }
+    .hero-card li {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.12);
+      font-size: 14.5px;
+    }
+    .hero-card li:last-child { border-bottom: none; }
+    .hero-card li span:last-child { color: var(--aqua); font-weight: 600; font-size: 13px; }
 
-    .ecosystem { overflow: hidden; }
-    .ecosystem-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 95px; align-items: center; }
-    .stakeholder-list { display: grid; grid-template-columns: 1fr 1fr; margin-top: 35px; border-top: 1px solid var(--line); }
-    .stakeholder-list div { padding: 15px 4px 15px 0; border-bottom: 1px solid var(--line); color: #344760; font-size: .91rem; }
-    .stakeholder-list div::before { content: "—"; margin-right: 10px; color: var(--blue); font-weight: 700; }
-    .ecosystem-art { position: relative; min-height: 410px; background: #eaf3f9; }
-    .ecosystem-art::before, .ecosystem-art::after { content: ""; position: absolute; border-radius: 50%; }
-    .ecosystem-art::before { top: 58px; left: 51px; width: 290px; height: 290px; border: 1px solid #92b9df; }
-    .ecosystem-art::after { top: 102px; left: 95px; width: 202px; height: 202px; background: var(--blue); box-shadow: 0 0 0 19px rgba(37,99,201,.13); }
-    .art-center { position: absolute; z-index: 1; top: 164px; left: 126px; width: 140px; color: white; font-family: "Manrope", sans-serif; font-size: 1.03rem; font-weight: 800; line-height: 1.25; text-align: center; }
-    .art-node { position: absolute; z-index: 2; padding: 10px 13px; background: white; box-shadow: 0 5px 16px rgba(24,63,107,.09); color: var(--ink); font-size: .71rem; font-weight: 700; }
-    .node-one { top: 26px; left: 26px; }.node-two { top: 32px; right: 20px; }.node-three { right: -5px; bottom: 83px; }.node-four { bottom: 14px; left: 35px; }
+    /* Section common */
+    section { padding: 80px 0; }
+    .section-head { max-width: 640px; margin-bottom: 48px; }
+    .section-head h2 { font-size: clamp(1.75rem, 3vw, 2.25rem); margin-bottom: 14px; letter-spacing: -0.02em; }
+    .section-head p { color: var(--muted); font-size: 1.05rem; }
 
-    .future { position: relative; padding: 102px 0; overflow: hidden; background: var(--ink); color: white; }
-    .future::before { content: "REVVA"; position: absolute; right: -19px; bottom: -72px; color: rgba(255,255,255,.035); font-family: "Manrope", sans-serif; font-size: 13rem; font-weight: 800; letter-spacing: -.1em; }
-    .future-grid { position: relative; z-index: 1; display: grid; grid-template-columns: .9fr 1.1fr; gap: 100px; align-items: start; }
-    .future .eyebrow { color: #8cb9ff; }.future h2 { margin: 17px 0; font-family: "Manrope", sans-serif; font-size: clamp(2.15rem, 3.7vw, 3.3rem); line-height: 1.12; letter-spacing: -.05em; }.future p { margin: 0; color: #bdcbe0; line-height: 1.78; }
-    .future-copy { display: grid; gap: 22px; padding-top: 9px; }
-    .future .button { align-self: start; margin-top: 10px; background: white; color: var(--ink); }.future .button:hover { background: #cfe1ff; }
-    .contact { padding: 105px 0; background: #f2f7fa; }
-    .contact-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 70px; align-items: start; }
-    .contact h2 { margin: 12px 0 16px; font-family: "Manrope", sans-serif; font-size: clamp(1.9rem, 3vw, 2.7rem); letter-spacing: -.05em; line-height: 1.17; }
-    .contact-copy { margin: 0 0 28px; max-width: 520px; color: var(--muted); line-height: 1.75; }
-    .contact-details { display: grid; gap: 18px; margin: 0; padding: 0; list-style: none; }
-    .contact-details li { display: grid; gap: 4px; padding: 18px 0; border-top: 1px solid var(--line); }
-    .contact-details li:last-child { border-bottom: 1px solid var(--line); }
-    .contact-details span { color: #8a96a8; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-    .contact-details a, .contact-details address { color: var(--ink); font-style: normal; font-size: 1.05rem; font-weight: 600; line-height: 1.55; }
-    .contact-details a:hover { color: var(--blue); }
-    .contact-panel { padding: 32px; background: var(--ink); color: white; }
-    .contact-panel .panel-label { color: #a9c5fa; font-size: .68rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-    .contact-panel h3 { margin: 16px 0 14px; font-family: "Manrope", sans-serif; font-size: 1.55rem; letter-spacing: -.03em; line-height: 1.25; }
-    .contact-panel p { margin: 0 0 28px; color: #bdcbe0; line-height: 1.7; }
-    .contact-panel .button { background: white; color: var(--ink); }
-    .contact-panel .button:hover { background: #cfe1ff; }
-    .insights { padding: 105px 0; background: white; }
-    .insights-header { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 42px; }
-    .insights-header .section-title { margin-bottom: 0; }
-    .insights-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
-    .insight-card { display: flex; flex-direction: column; gap: 12px; padding: 0; overflow: hidden; border: 1px solid var(--line); background: var(--mist); transition: .2s ease; }
-    .insight-card:hover { border-color: var(--blue); transform: translateY(-4px); box-shadow: 0 12px 29px rgba(20, 50, 90, .09); }
-    .insight-card img { display: block; width: 100%; height: 160px; object-fit: cover; background: #e8eef4; }
-    .insight-card-content { display: flex; flex-direction: column; gap: 12px; padding: 22px 24px 24px; flex: 1; }
-    .insight-card span { color: #8a96a8; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
-    .insight-card h3 { margin: 0; font-family: "Manrope", sans-serif; font-size: 1.15rem; letter-spacing: -.03em; line-height: 1.3; }
-    .insight-card p { margin: 0; color: var(--muted); font-size: .88rem; line-height: 1.65; flex: 1; }
-    .insight-card em { color: var(--blue); font-style: normal; font-weight: 700; font-size: .86rem; }
-    footer { padding: 28px 0; background: var(--ink); color: #a9b8ce; font-size: .75rem; }
-    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; }.footer-inner strong { color: white; letter-spacing: .1em; }
+    /* Pain points */
+    .pain { background: var(--mist); }
+    .pain-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+    }
+    .pain-card {
+      background: white; border: 1px solid var(--line);
+      border-radius: 12px; padding: 24px 20px;
+      transition: box-shadow .2s, border-color .2s;
+    }
+    .pain-card:hover { box-shadow: 0 12px 30px rgba(6,26,59,0.08); border-color: #c5d4e0; }
+    .pain-icon {
+      width: 42px; height: 42px; border-radius: 10px;
+      background: #e8f0fe; color: var(--blue);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px; margin-bottom: 14px; font-weight: 700;
+    }
+    .pain-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    .pain-card p { font-size: 14px; color: var(--muted); line-height: 1.5; }
 
-    @media (max-width: 850px) {
-      .menu-toggle { display: inline-flex; }
-      .nav { gap: 0; align-items: stretch; }
-      .nav-bar {
-        display: none;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        margin-top: 16px;
-        padding: 8px 0 4px;
-        border-top: 1px solid var(--line);
-      }
-      .nav-bar.is-open { display: flex; }
-      .nav-links {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        width: 100%;
-      }
-      .nav-links a {
-        display: block;
-        padding: 14px 4px;
-        border-bottom: 1px solid var(--line);
-        text-align: left;
-      }
-      .nav .button { width: 100%; margin-top: 14px; }
-      .hero {
-        display: flex;
-        flex-direction: column;
-        min-height: 0;
-        padding: 0;
-        background: #f7fafc;
-      }
-      .hero-media {
-        position: relative;
-        inset: auto;
-        z-index: 0;
-        width: 100%;
-        height: 280px;
-        flex-shrink: 0;
-      }
-      .hero-media img {
-        object-position: center 28%;
-      }
-      .hero-media::after {
-        background: linear-gradient(180deg, rgba(6, 26, 59, .12) 0%, transparent 45%, rgba(247, 250, 252, .55) 100%);
-      }
-      .hero-grid {
-        min-height: 0;
-        padding: 36px 0 64px;
-        gap: 28px;
-      }
-      .hero-panel { justify-self: start; max-width: none; }
-      .service-header .section-title { white-space: normal; }
-      .service-grid { grid-template-columns: 1fr 1fr; }
-      .ecosystem-art { max-width: 490px; width: 100%; }
-      .future-grid { gap: 18px; }
-      .hero-grid, .ecosystem-grid, .future-grid, .contact-grid { grid-template-columns: 1fr; gap: 45px; }
-      .hero-grid { gap: 28px; }
-      .insights-grid { grid-template-columns: 1fr 1fr; }
-      .insights-header { align-items: start; flex-direction: column; }
+    /* CINA Feature */
+    .cina-feature {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center;
+    }
+    .cina-feature h2 { font-size: clamp(1.7rem, 3vw, 2.15rem); margin-bottom: 16px; }
+    .cina-feature .lead { color: var(--muted); margin-bottom: 24px; font-size: 1.05rem; }
+    .check-list { list-style: none; margin-bottom: 28px; }
+    .check-list li {
+      position: relative; padding-left: 28px; margin-bottom: 12px;
+      font-size: 15px; color: var(--ink);
+    }
+    .check-list li::before {
+      content: '✓'; position: absolute; left: 0; color: var(--blue); font-weight: 700;
+    }
+    .compare {
+      background: var(--mist); border-radius: 14px; overflow: hidden;
+      border: 1px solid var(--line);
+    }
+    .compare-head {
+      display: grid; grid-template-columns: 1fr 1fr;
+      background: var(--ink); color: white; font-size: 13px; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    .compare-head div { padding: 14px 18px; }
+    .compare-head div:last-child { background: var(--blue); }
+    .compare-row {
+      display: grid; grid-template-columns: 1fr 1fr;
+      border-top: 1px solid var(--line); font-size: 14px;
+    }
+    .compare-row div { padding: 13px 18px; }
+    .compare-row div:last-child { background: #eef5ff; font-weight: 500; color: var(--ink); }
+
+    /* Services */
+    .services-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    }
+    .svc-card {
+      border: 1px solid var(--line); border-radius: 12px;
+      padding: 26px 22px; background: white;
+      transition: border-color .15s, box-shadow .15s;
+    }
+    .svc-card:hover { border-color: var(--blue); box-shadow: 0 10px 28px rgba(37,99,201,0.1); }
+    .svc-code { font-size: 12px; font-weight: 700; color: var(--blue); letter-spacing: 0.04em; margin-bottom: 8px; }
+    .svc-card h3 { font-size: 1.1rem; margin-bottom: 10px; }
+    .svc-card p { font-size: 14px; color: var(--muted); }
+
+    /* Process */
+    .process { background: var(--ink); color: white; }
+    .process .section-head h2 { color: white; }
+    .process .section-head p { color: rgba(255,255,255,0.7); }
+    .steps {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+    }
+    .step { position: relative; }
+    .step-num {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--blue); color: white;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 14px; margin-bottom: 14px;
+    }
+    .step h3 { font-size: 1.05rem; margin-bottom: 8px; color: white; }
+    .step p { font-size: 14px; color: rgba(255,255,255,0.65); }
+
+    /* CTA band */
+    .cta-band {
+      background: linear-gradient(135deg, var(--ink) 0%, var(--ink-light) 100%);
+      color: white; text-align: center; padding: 64px 0;
+    }
+    .cta-band h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 12px; color: white; }
+    .cta-band p { color: rgba(255,255,255,0.75); margin-bottom: 28px; max-width: 520px; margin-left: auto; margin-right: auto; }
+    .cta-band .btn { background: white; color: var(--ink) !important; }
+    .cta-band .btn:hover { background: var(--mist); }
+
+    /* Footer */
+    footer {
+      background: #040f22; color: rgba(255,255,255,0.7);
+      padding: 48px 0 28px; font-size: 14px;
+    }
+    .footer-grid {
+      display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px;
+      margin-bottom: 36px;
+    }
+    .footer-brand img { height: 40px; margin-bottom: 14px; filter: brightness(0) invert(1); opacity: 0.95; }
+    .footer-brand p { max-width: 260px; line-height: 1.5; }
+    footer h4 { color: white; font-size: 14px; margin-bottom: 14px; letter-spacing: 0.02em; }
+    footer ul { list-style: none; }
+    footer li { margin-bottom: 8px; }
+    footer a:hover { color: white; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 22px; display: flex; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px;
+    }
+
+    /* Page sections (hidden by default for SPA feel) */
+    .page { display: none; }
+    .page.active { display: block; }
+
+    /* Contact form */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+    .form-group { margin-bottom: 18px; }
+    .form-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: var(--ink); }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 12px 14px; border: 1px solid var(--line);
+      border-radius: 8px; font-size: 15px; font-family: inherit;
+      background: white; color: var(--ink);
+    }
+    .form-group input:focus, .form-group textarea:focus {
+      outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(37,99,201,0.15);
+    }
+    .form-group textarea { min-height: 120px; resize: vertical; }
+
+    /* Mobile */
+    @media (max-width: 900px) {
+      nav { display: none; }
+      nav.open { display: flex; flex-direction: column; position: absolute; top: 70px; left: 0; right: 0; background: white; padding: 20px; border-bottom: 1px solid var(--line); gap: 16px; }
+      .menu-toggle { display: block; }
+      .hero-grid, .cina-feature, .contact-grid { grid-template-columns: 1fr; }
+      .pain-grid, .services-grid, .steps { grid-template-columns: 1fr 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .hero-card { margin-top: 12px; }
     }
     @media (max-width: 560px) {
-      .container { width: min(100% - 32px, 1140px); }
-      .brand-logo { height: 84px; max-width: calc(94vw - 56px); }
-      .nav { gap: 0; }
-      .hero-media { height: 240px; }
-      .hero-media img { object-position: center 22%; }
-      .hero-grid { padding: 28px 0 52px; }
-      .hero h1 { font-size: 2.35rem; }
-      .hero-buttons { align-items: flex-start; flex-direction: column; }
-      .service-header .section-title { white-space: normal; }
-      .service-grid, .insights-grid { grid-template-columns: 1fr; }
-      .service-card { min-height: auto; }
-      .service-num { margin-bottom: 29px; }
-      .stakeholder-list { grid-template-columns: 1fr; }
-      .ecosystem-art { min-height: 365px; transform: scale(.89); transform-origin: left top; margin-bottom: -40px; }
-      .contact { padding: 70px 0; }
-      .footer-inner { align-items: flex-start; flex-direction: column; }
+      .pain-grid, .services-grid, .steps, .footer-grid { grid-template-columns: 1fr; }
+      .hero-stats { flex-direction: column; gap: 12px; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <div class="nav-top">
-        <a href="index.html" class="brand" aria-label="REVVA home">
-          <img class="brand-logo" src="assets/revva-logo.png" alt="REVVA Network" />
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
-          <span></span><span></span><span></span>
-        </button>
+
+<header>
+  <div class="container header-inner">
+    <a href="#" class="logo" onclick="showPage('home'); return false;">
+      <img src="revva-logo.png" alt="REVVA Network">
+    </a>
+    <button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button>
+    <nav id="main-nav">
+      <a href="#" class="nav-link active" data-page="home" onclick="showPage('home'); return false;">Home</a>
+      <a href="#" class="nav-link" data-page="cina" onclick="showPage('cina'); return false;">CINA™</a>
+      <a href="#" class="nav-link" data-page="services" onclick="showPage('services'); return false;">Services</a>
+      <a href="#" class="nav-link" data-page="attorneys" onclick="showPage('attorneys'); return false;">For Attorneys</a>
+      <a href="#" class="nav-link" data-page="contact" onclick="showPage('contact'); return false;">Contact</a>
+      <a href="#" class="btn" onclick="showPage('contact'); return false;">Authorize a Case →</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ==================== HOME ==================== -->
+<div id="home" class="page active">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Personal Injury • Clinical Intelligence</div>
+        <h1>Protect the medical foundation of <span>every case</span>.</h1>
+        <p class="hero-lead">Early clinical baselines, coordinated care, and defensible evidence that stop treatment gaps and preexisting attacks from destroying settlement value.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-lg" onclick="showPage('contact'); return false;">Speak with a Clinical Lead →</a>
+          <a href="#" class="btn btn-outline btn-lg" onclick="showPage('cina'); return false;">See How CINA Works</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>48</strong><span>States covered</span></div>
+          <div class="hero-stat"><strong>40+</strong><span>Legal nurses</span></div>
+          <div class="hero-stat"><strong>PCN</strong><span>Integrated provider</span></div>
+        </div>
       </div>
-      <div class="nav-bar" id="primary-nav">
-        <nav class="nav-links" aria-label="Primary navigation">
-          <a class="active" href="index.html">Home</a><a href="#services">Services</a><a href="#ecosystem">Who We Support</a><a href="#platform">The Platform</a><a href="blog.html">News &amp; Updates</a>
-        </nav>
-        <a class="button" href="contact.html#inquiry-form">Request a Consultation <span class="button-arrow">→</span></a>
+      <div class="hero-card">
+        <div class="label">Protecting Outcomes</div>
+        <h3>What attorneys use us to fix</h3>
+        <ul>
+          <li><span>Unclear preexisting baseline</span><span>01</span></li>
+          <li><span>Treatment gaps defense exploits</span><span>02</span></li>
+          <li><span>Fragmented / late records</span><span>03</span></li>
+          <li><span>Care that is hard to defend</span><span>04</span></li>
+          <li><span>Weak functional documentation</span><span>05</span></li>
+        </ul>
       </div>
     </div>
-  </header>
+  </section>
 
-  <main>
-    <section class="hero">
-      <div class="hero-media">
-        <img src="assets/hero-legal-nurses.jpg?v=2" alt="Professional REVVA legal nurses in business attire reviewing case records" />
+  <section class="pain">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">The real problem</div>
+        <h2>Built for the issues that kill settlement value</h2>
+        <p>These are the exact medical-evidence problems adjusters and defense counsel use to reduce offers and force weaker outcomes.</p>
       </div>
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">Personal injury, better connected</div>
-          <h1>Intelligent, evidence-based support for <em>personal injury.</em></h1>
-          <p>REVVA is building a connected personal-injury platform designed to improve clinical visibility, strengthen medical evidence, coordinate care, and create greater accountability throughout the life of a case.</p>
-          <div class="hero-buttons"><a class="button" href="contact.html#inquiry-form">Request a Consultation <span class="button-arrow">→</span></a><a class="hero-link" href="#services">Explore services <span>↓</span></a></div>
+      <div class="pain-grid">
+        <div class="pain-card">
+          <div class="pain-icon">01</div>
+          <h3>No clear baseline</h3>
+          <p>Without an early comprehensive assessment, defense rewrites the “before” picture and claims everything was preexisting.</p>
         </div>
-        <aside class="hero-panel">
-          <div class="panel-label">Protecting outcomes</div>
-          <h2>Risk Reduction, Early Insight, Visibility, Verification, and Accountability.</h2>
-          <ul class="panel-list"><li>Stronger clinical visibility <span>01</span></li><li>Clearer medical evidence <span>02</span></li><li>Greater case accountability <span>03</span></li></ul>
-        </aside>
-      </div>
-    </section>
-
-    <section class="services" id="services">
-      <div class="container">
-        <div class="service-header">
-          <h2 class="section-title">Clinical and medical-legal services for every stage of the case.</h2>
+        <div class="pain-card">
+          <div class="pain-icon">02</div>
+          <h3>Treatment gaps</h3>
+          <p>Real or apparent gaps (missed visits, delayed follow-up, missing records) become the primary argument that the injury resolved.</p>
         </div>
-        <div class="service-grid">
-          <article class="service-card"><span class="service-num">S-01 — CINA™</span><h3>Comprehensive Initial Nurse Assessment</h3><p>Comprehensive nurse baseline addressing injury history, symptoms, function, medications, care status, risks, barriers, and coordination priorities.</p></article>
-          <article class="service-card"><span class="service-num">S-02</span><h3>Legal Nurse Case Management</h3><p>Ongoing nurse case monitoring, plan and activity records, status reporting, authorized provider communication, issue escalation, and follow-through.</p></article>
-          <article class="service-card"><span class="service-num">S-03</span><h3>Ongoing Care Coordination</h3><p>Appointment, recommendation, record, referral, and barrier tracking with authorized communications among counsel, patient, providers, and other participants.</p></article>
-          <article class="service-card"><span class="service-num">S-04</span><h3>Medical Record Review &amp; Chronologies</h3><p>Record organization, clinical review, treatment timeline, chronology, summary, gap identification, and focused issue analysis.</p></article>
-          <article class="service-card"><span class="service-num">S-05</span><h3>Certified Medical Records Coordination</h3><p>Record requests, authorization and certification coordination, status tracking, completeness review, organization, and secure delivery.</p></article>
-          <article class="service-card"><span class="service-num">S-06</span><h3>Medical-Legal Evidence Review &amp; Quality Assurance</h3><p>Focused review of mechanism, chronology, preexisting conditions, documentation consistency, treatment support, and evidentiary gaps for counsel.</p></article>
-          <article class="service-card"><span class="service-num">S-07</span><h3>Utilization / Treatment Review (UTR/UR)</h3><p>Attorney-directed review of proposed or completed care for clinical support, documentation sufficiency, timing, sequencing, and guideline alignment.</p></article>
-          <article class="service-card"><span class="service-num">S-09</span><h3>Pre-Litigation Clinical Case Screening</h3><p>Early clinical screening of records and proposed care to identify strengths, risks, documentation gaps, and questions before significant case investment.</p></article>
-          <article class="service-card"><span class="service-num">S-10</span><h3>Clinical Team Conferences &amp; Status Reporting</h3><p>Structured interdisciplinary conferences, issue lists, action tracking, recommendations for consideration, and periodic reports to authorized counsel.</p></article>
-          <article class="service-card"><span class="service-num">S-11</span><h3>Life Care Planning Support</h3><p>Data collection, record development, clinical coordination, and qualified life-care-planning support as defined in the applicable module.</p></article>
-          <article class="service-card"><span class="service-num">S-12</span><h3>Vocational Rehabilitation Support</h3><p>Functional and vocational information development, record support, coordination, and qualified vocational consulting when expressly retained.</p></article>
-          <article class="service-card"><span class="service-num">S-13</span><h3>Expert Witness, Deposition &amp; Trial Support</h3><p>Separate written retention for expert reports, affidavits, deposition, hearing, or trial services by an accepted qualified professional.</p></article>
-          <article class="service-card"><span class="service-num">S-14</span><h3>Case Visibility Platform &amp; Practice Access</h3><p>Authorized portal access for scheduling, case status, task tracking, records, communications, reporting, and other enabled tools.</p></article>
-          <article class="service-card"><span class="service-num">S-15</span><h3>Other Approved Service</h3><p>A service expressly described in an incorporated module, Statement of Work, or written assignment authorization.</p></article>
+        <div class="pain-card">
+          <div class="pain-icon">03</div>
+          <h3>Fragmented records</h3>
+          <p>Late or incomplete chronologies force demand rework and leave experts and adjusters arguing from an incomplete story.</p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon">04</div>
+          <h3>Indefensible care</h3>
+          <p>Overtreatment or poorly sequenced care gets flagged and contaminates the entire medical specials package.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="ecosystem" id="ecosystem">
-      <div class="container ecosystem-grid">
-        <div>
-          <div class="eyebrow">Built for the ecosystem</div>
-          <h2 class="section-title">The right information, connected around the patient.</h2>
-          <p class="section-intro">REVVA supports the people and organizations working together to protect outcomes after an injury.</p>
-          <div class="stakeholder-list">
-            <div>Personal-injury attorneys</div><div>Primary care providers</div><div>Chiropractors &amp; specialists</div><div>Medical funding organizations</div><div>Life care planners</div><div>Legal nurse consultants</div><div>Nurse case managers</div><div>Injured patients &amp; families</div>
-          </div>
+  <section>
+    <div class="container cina-feature">
+      <div>
+        <div class="eyebrow">Flagship service</div>
+        <h2>CINA™ — The 3–4 hour clinical baseline attorneys actually need</h2>
+        <p class="lead">A structured, head-to-toe Comprehensive Initial Nurse Assessment that creates one accurate starting point for both the care plan and the legal theory of the case.</p>
+        <ul class="check-list">
+          <li>Injury history, current symptoms & mechanism</li>
+          <li>Functional status, ADLs, work capacity & barriers</li>
+          <li>Systematic preexisting condition documentation</li>
+          <li>Medications, care status, risks & coordination priorities</li>
+          <li>Clear, attorney-ready structured reporting</li>
+        </ul>
+        <a href="#" class="btn" onclick="showPage('cina'); return false;">Full CINA details →</a>
+      </div>
+      <div class="compare">
+        <div class="compare-head">
+          <div>Typical PCP Visit</div>
+          <div>CINA™</div>
         </div>
-        <div class="ecosystem-art" aria-label="Connected personal injury care ecosystem">
-          <div class="art-center">A more connected<br>case journey</div>
-          <div class="art-node node-one">Clinical care</div><div class="art-node node-two">Medical records</div><div class="art-node node-three">Legal teams</div><div class="art-node node-four">Patient support</div>
+        <div class="compare-row"><div>30–45 minutes</div><div>3–4 hours</div></div>
+        <div class="compare-row"><div>Focused on chief complaint</div><div>Full functional + contextual baseline</div></div>
+        <div class="compare-row"><div>Limited preexisting review</div><div>Systematic preexisting + change capture</div></div>
+        <div class="compare-row"><div>Minimal barrier identification</div><div>Explicit risks, ADLs, work & home barriers</div></div>
+        <div class="compare-row"><div>Short note</div><div>Structured legal-nurse report</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="process">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow" style="color:var(--aqua)">How it works with PrimeCare</div>
+        <h2>Warm insertion after the initial visit</h2>
+        <p>REVVA is already listed as a PrimeCare Network provider. The highest-converting path is right after the new-patient evaluation.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>New patient evaluated</h3>
+          <p>Patient completes the initial visit through the PrimeCare pathway.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Clinical hand-off</h3>
+          <p>Irving / care coordination notifies REVVA. Letitia or designated nurse contacts counsel.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Simple authorization</h3>
+          <p>One-page authorization for CINA. Low-friction ask focused on the baseline value.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Baseline delivered</h3>
+          <p>Structured CINA report within days — ready for care planning and case theory.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="future" id="platform">
-      <div class="container future-grid">
-        <div><div class="eyebrow">A better way is being built</div><h2>Infrastructure for the entire life of a case.</h2></div>
-        <div class="future-copy">
-          <p>Personal-injury cases are often managed through disconnected offices, delayed records, manual follow-up, fragmented communication, and limited clinical visibility. REVVA is building the infrastructure to connect those moving parts.</p>
-          <p>The REVVA platform will bring together clinical oversight, appointments, medical records, case timelines, patient navigation, evidence-based review, treatment verification, utilization review, and stakeholder communication within one coordinated environment.</p>
-          <a class="button" href="contact.html">Speak With REVVA <span class="button-arrow">→</span></a>
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Full capability</div>
+        <h2>Clinical & medical-legal services for every stage</h2>
+        <p>From the first baseline through life care planning and expert support.</p>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card">
+          <div class="svc-code">S-01</div>
+          <h3>CINA™</h3>
+          <p>Comprehensive Initial Nurse Assessment — the clinical baseline that anchors the case.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-code">S-02 / S-03</div>
+          <h3>Case Management & Care Coordination</h3>
+          <p>Ongoing monitoring, appointment tracking, barrier resolution, and status reporting to counsel.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-code">S-04 / S-05</div>
+          <h3>Records & Chronologies</h3>
+          <p>Organization, clinical review, treatment timelines, gap identification, and certified record coordination.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-code">S-06 / S-07</div>
+          <h3>Evidence & Utilization Review</h3>
+          <p>Medical-legal quality assurance and attorney-directed treatment review for defensibility.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-code">S-11 / S-12</div>
+          <h3>Life Care & Vocational Support</h3>
+          <p>Data collection and qualified support for future care and vocational impact analysis.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-code">S-13</div>
+          <h3>Expert & Trial Support</h3>
+          <p>Separate retention for reports, depositions, and trial testimony by qualified professionals.</p>
         </div>
       </div>
-    </section>
-
-    <section class="insights" id="news">
-      <div class="container">
-        <div class="insights-header">
-          <div>
-            <div class="eyebrow">News &amp; Updates</div>
-            <h2 class="section-title">News and updates for the personal-injury ecosystem.</h2>
-          </div>
-          <a class="button" href="blog.html">View all updates <span class="button-arrow">→</span></a>
-        </div>
-        <div class="insights-grid">
-          <a class="insight-card" href="blog.html?post=california-sb-623-and-defensible-pi-care">
-            <img src="assets/pi-medical-defensibility.jpg" alt="Legal nurse reviewing itemized medical bills and geographic pricing documentation" />
-            <div class="insight-card-content">
-              <span>Market &amp; Policy</span>
-              <h3>California SB 623 and the Shift Toward Defensible PI Care</h3>
-              <p>Lien-based treatment, medical-bill defensibility, and capital in PI infrastructure are converging around the same question: can the care be proven?</p>
-              <em>Read update →</em>
-            </div>
-          </a>
-          <a class="insight-card" href="blog.html?post=before-you-measure-the-injury-establish-the-baseline">
-            <img src="assets/clinical-baseline-assessment.jpg" alt="Legal nurse establishing a pre-injury clinical baseline from medical records" />
-            <div class="insight-card-content">
-              <span>Medical-Legal</span>
-              <h3>Before You Measure the Injury, Establish the Baseline</h3>
-              <p>What changed after the injury depends on what was true before. A clinical baseline gives chronology the context it needs.</p>
-              <em>Read update →</em>
-            </div>
-          </a>
-          <a class="insight-card" href="blog.html?post=ai-can-read-the-medical-record">
-            <img src="assets/ai-clinical-verification.jpg" alt="Legal nurse reviewing medical records with clinical verification focus" />
-            <div class="insight-card-content">
-              <span>Medical-Legal</span>
-              <h3>AI Can Read the Medical Record. But Who Verifies the Clinical Story?</h3>
-              <p>Technology can organize and search records faster. Nurse-led verification helps firms understand what the documentation means.</p>
-              <em>Read update →</em>
-            </div>
-          </a>
-        </div>
+      <div style="text-align:center; margin-top:36px;">
+        <a href="#" class="btn btn-outline" onclick="showPage('services'); return false;">View all services →</a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="contact" id="contact">
-      <div class="container contact-grid">
-        <div>
-          <div class="eyebrow">Contact us</div>
-          <h2>Reach the REVVA team.</h2>
-          <p class="contact-copy">For consultations, partnerships, or case referrals, contact our clinical and medical-legal team.</p>
-          <ul class="contact-details">
-            <li>
-              <span>Email</span>
-              <a href="mailto:info@revvanetwork.com">info@revvanetwork.com</a>
-            </li>
-            <li>
-              <span>Phone</span>
-              <a href="tel:+18884748473">(888) 474-8473</a>
-            </li>
-            <li>
-              <span>Office</span>
-              <address>2020 Southwest Fwy, Suite 326<br>Houston, TX 77098</address>
-            </li>
+  <section class="cta-band">
+    <div class="container">
+      <h2>Ready to put a stronger clinical foundation under your next case?</h2>
+      <p>Authorize a CINA on a new PrimeCare patient this week and evaluate the work product yourself.</p>
+      <a href="#" class="btn btn-lg" onclick="showPage('contact'); return false;">Authorize a Case / Request Consultation →</a>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== CINA PAGE ==================== -->
+<div id="cina" class="page">
+  <section class="hero" style="padding-bottom:60px;">
+    <div class="container">
+      <div class="eyebrow">Flagship Service</div>
+      <h1 style="max-width:720px;">CINA™ — The 3–4 hour clinical baseline attorneys actually need</h1>
+      <p class="hero-lead" style="max-width:600px;">A Comprehensive Initial Nurse Assessment that surfaces the full injury picture, functional impact, preexisting factors, and barriers — so your case theory and care plan start from the same accurate foundation.</p>
+      <div class="hero-actions">
+        <a href="#" class="btn btn-lg" onclick="showPage('contact'); return false;">Authorize a CINA →</a>
+        <a href="#" class="btn btn-outline btn-lg" onclick="showPage('home'); return false;">← Back to overview</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container" style="display:grid; grid-template-columns:1fr 1fr; gap:48px;">
+      <div>
+        <h2 style="margin-bottom:16px;">What the assessment covers</h2>
+        <ul class="check-list">
+          <li>Detailed injury history and mechanism</li>
+          <li>Current symptoms and clinical presentation</li>
+          <li>Functional status and activities of daily living</li>
+          <li>Work capacity and occupational impact</li>
+          <li>Medications and current care status</li>
+          <li>Systematic review of preexisting conditions</li>
+          <li>Home, marital, and environmental barriers</li>
+          <li>Risks and coordination priorities</li>
+        </ul>
+      </div>
+      <div>
+        <h2 style="margin-bottom:16px;">Why this matters for settlement</h2>
+        <p style="color:var(--muted); margin-bottom:16px;">Defense and adjusters routinely attack two things: “it was preexisting” and “look at the treatment gaps.” An early, thorough baseline makes both arguments substantially harder.</p>
+        <p style="color:var(--muted); margin-bottom:16px;">A 30–45 minute PCP note cannot capture the functional and contextual detail that later supports damages, life care planning, and expert opinions. CINA does.</p>
+        <p style="color:var(--muted);">The result is a cleaner medical narrative, stronger chronologies, and less rework when demand packages are prepared.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pain">
+    <div class="container">
+      <h2 style="margin-bottom:28px; text-align:center;">Typical Visit vs CINA</h2>
+      <div class="compare" style="max-width:720px; margin:0 auto;">
+        <div class="compare-head">
+          <div>Typical Initial Visit</div>
+          <div>CINA™</div>
+        </div>
+        <div class="compare-row"><div>30–45 minutes</div><div>3–4 hours</div></div>
+        <div class="compare-row"><div>Chief complaint focused</div><div>Head-to-toe + functional baseline</div></div>
+        <div class="compare-row"><div>Limited preexisting exploration</div><div>Systematic preexisting documentation</div></div>
+        <div class="compare-row"><div>Minimal ADL / work / barrier detail</div><div>Explicit functional & barrier mapping</div></div>
+        <div class="compare-row"><div>Standard clinical note</div><div>Structured legal-nurse report for counsel</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <h2>Authorize a CINA on your next new patient</h2>
+      <p>Especially powerful when inserted through the PrimeCare Network pathway right after the initial evaluation.</p>
+      <a href="#" class="btn btn-lg" onclick="showPage('contact'); return false;">Request Authorization / Consultation →</a>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== SERVICES PAGE ==================== -->
+<div id="services" class="page">
+  <section class="hero" style="padding-bottom:40px;">
+    <div class="container">
+      <div class="eyebrow">Full Service Menu</div>
+      <h1>Clinical & medical-legal support for every stage of the case</h1>
+      <p class="hero-lead">From the first baseline through ongoing coordination, evidence development, and expert support.</p>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <div class="services-grid">
+        <div class="svc-card"><div class="svc-code">S-01</div><h3>CINA™ — Comprehensive Initial Nurse Assessment</h3><p>Full nurse baseline: injury history, symptoms, function, medications, care status, risks, barriers, and coordination priorities.</p></div>
+        <div class="svc-card"><div class="svc-code">S-02</div><h3>Legal Nurse Case Management</h3><p>Ongoing monitoring, plan and activity records, status reporting, authorized provider communication, issue escalation, and follow-through.</p></div>
+        <div class="svc-card"><div class="svc-code">S-03</div><h3>Ongoing Care Coordination</h3><p>Appointment, recommendation, record, referral, and barrier tracking with authorized communications among counsel, patient, and providers.</p></div>
+        <div class="svc-card"><div class="svc-code">S-04</div><h3>Medical Record Review & Chronologies</h3><p>Record organization, clinical review, treatment timeline, chronology, summary, gap identification, and focused issue analysis.</p></div>
+        <div class="svc-card"><div class="svc-code">S-05</div><h3>Certified Medical Records Coordination</h3><p>Record requests, authorization and certification coordination, status tracking, completeness review, organization, and secure delivery.</p></div>
+        <div class="svc-card"><div class="svc-code">S-06</div><h3>Medical-Legal Evidence Review & QA</h3><p>Focused review of mechanism, chronology, preexisting conditions, documentation consistency, treatment support, and evidentiary gaps.</p></div>
+        <div class="svc-card"><div class="svc-code">S-07</div><h3>Utilization / Treatment Review</h3><p>Attorney-directed review of proposed or completed care for clinical support, documentation sufficiency, timing, sequencing, and guideline alignment.</p></div>
+        <div class="svc-card"><div class="svc-code">S-09</div><h3>Pre-Litigation Clinical Case Screening</h3><p>Early clinical screening of records and proposed care to identify strengths, risks, documentation gaps, and questions before major investment.</p></div>
+        <div class="svc-card"><div class="svc-code">S-10</div><h3>Clinical Team Conferences & Reporting</h3><p>Structured interdisciplinary conferences, issue lists, action tracking, recommendations, and periodic reports to authorized counsel.</p></div>
+        <div class="svc-card"><div class="svc-code">S-11</div><h3>Life Care Planning Support</h3><p>Data collection, record development, clinical coordination, and qualified life-care-planning support as defined in the applicable module.</p></div>
+        <div class="svc-card"><div class="svc-code">S-12</div><h3>Vocational Rehabilitation Support</h3><p>Functional and vocational information development, record support, coordination, and qualified vocational consulting when retained.</p></div>
+        <div class="svc-card"><div class="svc-code">S-13</div><h3>Expert Witness, Deposition & Trial Support</h3><p>Separate written retention for expert reports, affidavits, deposition, hearing, or trial services by an accepted qualified professional.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== FOR ATTORNEYS ==================== -->
+<div id="attorneys" class="page">
+  <section class="hero" style="padding-bottom:50px;">
+    <div class="container">
+      <div class="eyebrow">For Personal Injury Counsel</div>
+      <h1>We exist to make the medical side of your cases harder to attack</h1>
+      <p class="hero-lead">Treatment gaps, preexisting ambiguity, and incomplete records are the tools adjusters and defense use every day. REVVA is built to take those tools away early.</p>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <div class="pain-grid" style="grid-template-columns:1fr 1fr;">
+        <div class="pain-card">
+          <h3 style="margin-bottom:10px;">The problems you already know</h3>
+          <ul class="check-list" style="margin:0;">
+            <li>Defense claims “preexisting” because no early baseline exists</li>
+            <li>Treatment gaps become the central argument against severity</li>
+            <li>Records arrive late and fragmented → demand rework</li>
+            <li>Experts inherit a messy file and become vulnerable on cross</li>
+            <li>Overtreatment or poor sequencing contaminates specials</li>
           </ul>
         </div>
-        <aside class="contact-panel">
-          <div class="panel-label">Ready when you are</div>
-          <h3>Our clinical and medical-legal teams are available to support cases today.</h3>
-          <p>Share a case, request a consultation, or explore how REVVA can strengthen clinical visibility and medical evidence.</p>
-          <a class="button" href="contact.html#inquiry-form">Request a Consultation <span class="button-arrow">→</span></a>
-        </aside>
+        <div class="pain-card">
+          <h3 style="margin-bottom:10px;">What we deliver instead</h3>
+          <ul class="check-list" style="margin:0;">
+            <li>Early CINA baseline that locks in the clinical starting point</li>
+            <li>Active coordination that reduces avoidable gaps</li>
+            <li>Clean chronologies and organized records ready for demand</li>
+            <li>Utilization review that keeps care defensible</li>
+            <li>Structured reporting your experts can actually use</li>
+          </ul>
+        </div>
       </div>
-    </section>
-  </main>
-  <footer><div class="container footer-inner"><span><strong>REVVA</strong> — Protecting Outcomes.</span><span>© 2026 REVVA Network. All rights reserved.</span></div></footer>
-  <script>
-    (function () {
-      var toggle = document.querySelector(".menu-toggle");
-      var panel = document.getElementById("primary-nav");
-      if (!toggle || !panel) return;
-      toggle.addEventListener("click", function () {
-        var open = toggle.getAttribute("aria-expanded") === "true";
-        toggle.setAttribute("aria-expanded", String(!open));
-        toggle.setAttribute("aria-label", open ? "Open menu" : "Close menu");
-        panel.classList.toggle("is-open", !open);
-      });
-      panel.querySelectorAll("a").forEach(function (link) {
-        link.addEventListener("click", function () {
-          toggle.setAttribute("aria-expanded", "false");
-          toggle.setAttribute("aria-label", "Open menu");
-          panel.classList.remove("is-open");
-        });
-      });
-    })();
-  </script>
+      <div style="margin-top:40px; text-align:center;">
+        <a href="#" class="btn btn-lg" onclick="showPage('contact'); return false;">Talk to the clinical team about your next case →</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== CONTACT ==================== -->
+<div id="contact" class="page">
+  <section class="hero" style="padding-bottom:40px;">
+    <div class="container">
+      <div class="eyebrow">Get Started</div>
+      <h1>Authorize a case or request a consultation</h1>
+      <p class="hero-lead">Tell us about the matter. We will respond quickly with next steps for CINA authorization or a clinical discussion.</p>
+    </div>
+  </section>
+  <section>
+    <div class="container contact-grid">
+      <div>
+        <form onsubmit="event.preventDefault(); alert('This is a mockup form. In production this would submit to your team.');">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Full name" required>
+          </div>
+          <div class="form-group">
+            <label>Firm / Organization</label>
+            <input type="text" placeholder="Law firm or company">
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="you@firm.com" required>
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" placeholder="(555) 555-5555">
+          </div>
+          <div class="form-group">
+            <label>How can we help?</label>
+            <select>
+              <option>Authorize a CINA on a new patient</option>
+              <option>Request a clinical consultation</option>
+              <option>Discuss ongoing case management</option>
+              <option>General inquiry / partnership</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Brief details (optional)</label>
+            <textarea placeholder="Patient status, timing, or specific questions..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-lg" style="width:100%; justify-content:center;">Submit Request →</button>
+        </form>
+      </div>
+      <div>
+        <h3 style="margin-bottom:16px;">Direct contact</h3>
+        <p style="color:var(--muted); margin-bottom:20px;">For urgent matters or existing relationships, reach the team directly.</p>
+        <p style="margin-bottom:10px;"><strong>Email</strong><br><a href="mailto:info@revvanetwork.com" style="color:var(--blue);">info@revvanetwork.com</a></p>
+        <p style="margin-bottom:10px;"><strong>Phone</strong><br><a href="tel:+18884748473" style="color:var(--blue);">(888) 474-8473</a></p>
+        <p style="margin-bottom:24px;"><strong>Office</strong><br>2020 Southwest Fwy, Suite 326<br>Houston, TX 77098</p>
+        <div style="background:var(--mist); border-radius:12px; padding:20px; border:1px solid var(--line);">
+          <strong style="display:block; margin-bottom:6px;">PrimeCare Network partners</strong>
+          <p style="font-size:14px; color:var(--muted); margin:0;">If this is a new PCN patient, mention it in the form or call so we can prioritize the post-initial-visit hand-off.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="revva-logo.png" alt="REVVA Network">
+        <p>Intelligent clinical & medical-legal support that protects the foundation of personal injury cases.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('cina'); return false;">CINA™</a></li>
+          <li><a href="#" onclick="showPage('services'); return false;">Case Management</a></li>
+          <li><a href="#" onclick="showPage('services'); return false;">Records & Chronologies</a></li>
+          <li><a href="#" onclick="showPage('services'); return false;">Life Care Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>For Counsel</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('attorneys'); return false;">Why attorneys use us</a></li>
+          <li><a href="#" onclick="showPage('contact'); return false;">Authorize a case</a></li>
+          <li><a href="#" onclick="showPage('contact'); return false;">Request consultation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@revvanetwork.com">info@revvanetwork.com</a></li>
+          <li><a href="tel:+18884748473">(888) 474-8473</a></li>
+          <li>Houston, TX</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 REVVA Network. All rights reserved.</span>
+      <span>Protecting Outcomes.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function showPage(id) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    document.querySelectorAll('.nav-link').forEach(a => {
+      a.classList.toggle('active', a.dataset.page === id);
+    });
+    document.querySelector('nav').classList.remove('open');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
 </body>
 </html>
