@@ -1,322 +1,148 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact Us | REVVA Network</title>
-  <meta name="description" content="Contact REVVA Network for consultations, partnerships, or case referrals. Email info@revvanetwork.com or call (888) 474-8473." />
-  <link rel="canonical" href="https://revvanetwork.com/contact.html" />
-  <link rel="icon" href="assets/favicon.png" type="image/png" />
-  <link rel="apple-touch-icon" href="assets/favicon.png" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="REVVA Network" />
-  <meta property="og:title" content="Contact Us | REVVA Network" />
-  <meta property="og:description" content="Reach the REVVA team for consultations, partnerships, or case referrals. Clinical and medical-legal support for personal injury." />
-  <meta property="og:url" content="https://revvanetwork.com/contact.html" />
-  <meta property="og:image" content="https://revvanetwork.com/assets/revva-logo.png" />
-  <meta property="og:image:secure_url" content="https://revvanetwork.com/assets/revva-logo.png" />
-  <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:width" content="1024" />
-  <meta property="og:image:height" content="358" />
-  <meta property="og:image:alt" content="REVVA Network logo" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Contact Us | REVVA Network" />
-  <meta name="twitter:description" content="Reach the REVVA team for consultations, partnerships, or case referrals." />
-  <meta name="twitter:image" content="https://revvanetwork.com/assets/revva-logo.png" />
-  <meta name="twitter:image:alt" content="REVVA Network logo" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --ink: #061a3b;
-      --blue: #2563c9;
-      --line: #dce5eb;
-      --muted: #65748a;
-      --white: #fff;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; color: var(--ink); background: var(--white); font-family: "DM Sans", sans-serif; }
-    a { color: inherit; text-decoration: none; }
-    .container { width: min(1140px, calc(100% - 48px)); margin: 0 auto; }
-    .eyebrow { display: flex; align-items: center; gap: 10px; color: var(--blue); font-size: .73rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-    .eyebrow::before { content: ""; width: 28px; height: 2px; background: currentColor; }
-    .button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 50px; padding: 0 23px; border: 1px solid transparent; background: var(--blue); color: #fff; font-size: .88rem; font-weight: 700; transition: .2s ease; cursor: pointer; }
-    .button:hover { background: var(--ink); transform: translateY(-2px); }
-    .button-arrow { font-size: 1.15rem; line-height: 1; }
-
-    header { padding: 22px 0 18px; border-bottom: 1px solid rgba(6, 26, 59, .09); position: relative; z-index: 50; }
-    .nav { display: flex; flex-direction: column; align-items: center; width: 100%; gap: 16px; }
-    .nav-top { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; }
-    .brand { display: inline-flex; align-items: center; justify-content: center; }
-    .brand-logo { display: block; height: 110px; width: auto; max-width: min(560px, 92vw); object-fit: contain; }
-    .menu-toggle {
-      display: none;
-      position: absolute;
-      right: 0;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 44px;
-      height: 44px;
-      padding: 0;
-      border: 1px solid var(--line);
-      background: white;
-      cursor: pointer;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 5px;
-    }
-    .menu-toggle span {
-      display: block;
-      width: 18px;
-      height: 2px;
-      background: var(--ink);
-      transition: .2s ease;
-    }
-    .menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
-    .menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-    .nav-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 18px 28px; width: 100%; }
-    .nav-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 18px 28px; color: #32435e; font-size: .82rem; font-weight: 600; }
-    .nav-links a:hover, .nav-links a.active { color: var(--blue); }
-    .nav .button { min-height: 42px; padding: 0 18px; }
-
-    .page-hero { padding: 72px 0 36px; background: linear-gradient(115deg, #f5f9fc 0%, #fff 65%); }
-    .page-hero h1 { margin: 16px 0 14px; font-family: "Manrope", sans-serif; font-size: clamp(2.4rem, 5vw, 3.8rem); letter-spacing: -.05em; line-height: 1.08; }
-    .page-hero p { max-width: 620px; margin: 0; color: var(--muted); font-size: 1.05rem; line-height: 1.75; }
-
-    .contact { padding: 40px 0 105px; background: #f2f7fa; }
-    .contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: start; }
-    .contact-details { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; background: white; border: 1px solid var(--line); }
-    .contact-details li { display: grid; gap: 6px; padding: 24px 28px; border-bottom: 1px solid var(--line); }
-    .contact-details li:last-child { border-bottom: 0; }
-    .contact-details span { color: #8a96a8; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-    .contact-details a, .contact-details address { color: var(--ink); font-style: normal; font-size: 1.05rem; font-weight: 600; line-height: 1.55; }
-    .contact-details a:hover { color: var(--blue); }
-
-    .contact-form {
-      display: grid;
-      gap: 18px;
-      padding: 32px;
-      background: white;
-      border: 1px solid var(--line);
-    }
-    .contact-form h2 {
-      margin: 0 0 4px;
-      font-family: "Manrope", sans-serif;
-      font-size: 1.45rem;
-      letter-spacing: -.03em;
-    }
-    .form-intro { margin: 0 0 8px; color: var(--muted); font-size: .92rem; line-height: 1.6; }
-    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    .field { display: grid; gap: 8px; }
-    .field label { color: #4d5d73; font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
-    .field input,
-    .field select,
-    .field textarea {
-      width: 100%;
-      padding: 13px 14px;
-      border: 1px solid #cfd9e3;
-      background: #fbfcfd;
-      color: var(--ink);
-      font: inherit;
-      font-size: .95rem;
-      outline: none;
-      transition: border-color .15s ease, box-shadow .15s ease;
-    }
-    .field select {
-      appearance: none;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23061a3b' d='M1.4 0.6 6 5.2 10.6.6 12 2 6 8 0 2z'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right 14px center;
-      padding-right: 40px;
-    }
-    .field textarea { min-height: 140px; resize: vertical; }
-    .field input:focus,
-    .field select:focus,
-    .field textarea:focus {
-      border-color: var(--blue);
-      box-shadow: 0 0 0 3px rgba(37, 99, 201, .12);
-      background: white;
-    }
-    .contact-form .button { justify-self: start; margin-top: 4px; border: 0; }
-
-    footer { padding: 28px 0; background: var(--ink); color: #a9b8ce; font-size: .75rem; }
-    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
-    .footer-inner strong { color: white; letter-spacing: .1em; }
-
-    @media (max-width: 850px) {
-      .menu-toggle { display: inline-flex; }
-      .nav { gap: 0; align-items: stretch; }
-      .nav-bar {
-        display: none;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        margin-top: 16px;
-        padding: 8px 0 4px;
-        border-top: 1px solid var(--line);
-      }
-      .nav-bar.is-open { display: flex; }
-      .nav-links {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        width: 100%;
-      }
-      .nav-links a {
-        display: block;
-        padding: 14px 4px;
-        border-bottom: 1px solid var(--line);
-        text-align: left;
-      }
-      .nav .button { width: 100%; margin-top: 14px; }
-      .contact-grid { grid-template-columns: 1fr; gap: 28px; }
-    }
-    @media (max-width: 560px) {
-      .container { width: min(100% - 32px, 1140px); }
-      .brand-logo { height: 84px; max-width: calc(94vw - 56px); }
-      .nav { gap: 0; }
-      .page-hero { padding: 48px 0 24px; }
-      .contact { padding: 24px 0 70px; }
-      .form-row { grid-template-columns: 1fr; }
-      .contact-form { padding: 22px; }
-      .footer-inner { align-items: flex-start; flex-direction: column; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | REVVA Network</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <div class="nav-top">
-        <a href="index.html" class="brand" aria-label="REVVA home">
-          <img class="brand-logo" src="assets/revva-logo.png" alt="REVVA Network" />
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-      <div class="nav-bar" id="primary-nav">
-        <nav class="nav-links" aria-label="Primary navigation">
-          <a href="index.html">Home</a>
-          <a href="index.html#services">Services</a>
-          <a href="index.html#ecosystem">Who We Support</a>
-          <a href="index.html#platform">The Platform</a>
-          <a href="blog.html">News &amp; Updates</a>
-        </nav>
-        <a class="button" href="#inquiry-form">Request a Consultation <span class="button-arrow">→</span></a>
+
+<header>
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><img src="assets/revva-logo.png" alt="REVVA Network"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="primary-nav">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="cina.html" data-nav="cina">CINA™</a>
+      <a href="services.html" data-nav="services">Services</a>
+      <a href="attorneys.html" data-nav="attorneys">For Attorneys</a>
+      <a href="blog.html" data-nav="blog">News &amp; Updates</a>
+      <a href="contact.html" data-nav="contact">Contact</a>
+      <a href="contact.html#inquiry-form" class="btn">Authorize a Case →</a>
+    </nav>
+  </div>
+</header>
+<div class="color-bar">
+  <span class="g">Risk Reduction</span><span class="sep">|</span>
+  <span class="b">Early Insight</span><span class="sep">|</span>
+  <span class="p">Visibility</span><span class="sep">|</span>
+  <span class="o">Verification</span><span class="sep">|</span>
+  <span class="n">Accountability</span>
+</div>
+
+
+<section class="hero" style="padding-bottom:30px;">
+  <div class="container">
+    <div class="eyebrow">Get Started</div>
+    <h1>Authorize a case or request a consultation</h1>
+    <p class="hero-lead">Tell us about the matter. We will respond quickly with next steps.</p>
+  </div>
+</section>
+<section>
+  <div class="container contact-grid">
+    <div>
+      <form id="inquiry-form" action="https://formsubmit.co/info@revvanetwork.com" method="POST">
+        <input type="hidden" name="_subject" value="New REVVA website inquiry" />
+        <input type="hidden" name="_cc" value="CaseReview@RevvaNetwork.com,arley@gbmgm.com,balaj@gbmgm.com" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+        <div class="form-group"><label for="name">Your Name</label><input id="name" name="name" type="text" placeholder="Full name" required autocomplete="name"></div>
+        <div class="form-group"><label for="organization">Firm / Organization</label><input id="organization" name="organization" type="text" placeholder="Law firm or company" autocomplete="organization"></div>
+        <div class="form-group"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@firm.com" required autocomplete="email"></div>
+        <div class="form-group"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="(555) 555-5555" autocomplete="tel"></div>
+        <div class="form-group"><label for="help">How can we help?</label>
+          <select id="help" name="help" required>
+            <option value="" disabled selected>Select one</option>
+            <option value="Authorize a CINA on a new patient">Authorize a CINA on a new patient</option>
+            <option value="Request a clinical consultation">Request a clinical consultation</option>
+            <option value="Discuss ongoing case management">Discuss ongoing case management</option>
+            <option value="General inquiry / partnership">General inquiry / partnership</option>
+          </select>
+        </div>
+        <div class="form-group"><label for="message">Brief details (optional)</label><textarea id="message" name="message" placeholder="Patient status, timing, or specific questions..."></textarea></div>
+        <button type="submit" class="btn btn-lg" style="width:100%; justify-content:center;">Submit Request →</button>
+      </form>
+    </div>
+    <div>
+      <h3 style="margin-bottom:14px;">Direct contact</h3>
+      <p style="color:var(--gray); margin-bottom:18px;">For urgent matters or existing relationships, reach the team directly.</p>
+      <p style="margin-bottom:10px;"><strong>Email</strong><br><a href="mailto:CaseReview@RevvaNetwork.com" style="color:var(--blue);">CaseReview@RevvaNetwork.com</a></p>
+      <p style="margin-bottom:10px;"><strong>Phone</strong><br><a href="tel:+18887105144" style="color:var(--blue);">(888) 710-5144</a></p>
+      <p style="margin-bottom:22px;"><strong>Office</strong><br>2020 Southwest Fwy, Suite 326<br>Houston, TX 77098</p>
+      <div style="background:var(--light); border-radius:12px; padding:18px; border:1px solid var(--line);">
+        <strong style="display:block; margin-bottom:6px;">Working with your network</strong>
+        <p style="font-size:13.5px; color:var(--gray); margin:0;">We integrate with the provider networks you already use and are also connected to additional networks and expert witnesses to give your clients strong access to care.</p>
       </div>
     </div>
-  </header>
+  </div>
+</section>
 
-  <main>
-    <section class="page-hero">
-      <div class="container">
-        <div class="eyebrow">Contact us</div>
-        <h1>Reach the REVVA team.</h1>
-        <p>For consultations, partnerships, or case referrals, contact our clinical and medical-legal team.</p>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/revva-logo.png" alt="REVVA Network">
+        <p>Intelligent clinical & medical-legal support that protects the foundation of personal injury cases.</p>
       </div>
-    </section>
-
-    <section class="contact">
-      <div class="container contact-grid">
-        <ul class="contact-details">
-          <li>
-            <span>Email</span>
-            <a href="mailto:info@revvanetwork.com">info@revvanetwork.com</a>
-          </li>
-          <li>
-            <span>Phone</span>
-            <a href="tel:+18884748473">(888) 474-8473</a>
-          </li>
-          <li>
-            <span>Office</span>
-            <address>2020 Southwest Fwy, Suite 326<br>Houston, TX 77098</address>
-          </li>
-        </ul>
-
-        <form
-          id="inquiry-form"
-          class="contact-form"
-          action="https://formsubmit.co/info@revvanetwork.com"
-          method="POST"
-        >
-          <h2>Send a message</h2>
-          <p class="form-intro">Tell us who you are and how we can help. We will follow up as soon as possible.</p>
-
-          <input type="hidden" name="_subject" value="New REVVA website inquiry" />
-          <input type="hidden" name="_cc" value="arley@gbmgm.com,balaj@gbmgm.com" />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
-
-          <div class="form-row">
-            <div class="field">
-              <label for="name">Full name</label>
-              <input id="name" name="name" type="text" required autocomplete="name" placeholder="Your name" />
-            </div>
-            <div class="field">
-              <label for="role">I am a</label>
-              <select id="role" name="role" required>
-                <option value="" disabled selected>Select one</option>
-                <option value="Patient">Patient</option>
-                <option value="Provider">Provider</option>
-                <option value="Attorney">Attorney</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="email">Email</label>
-              <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" />
-            </div>
-            <div class="field">
-              <label for="phone">Phone</label>
-              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555" />
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" required placeholder="How can REVVA help?"></textarea>
-          </div>
-
-          <button class="button" type="submit">Submit inquiry <span class="button-arrow">→</span></button>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <span><strong>REVVA</strong> — Protecting Outcomes.</span>
+      <div><h4>Services</h4><ul>
+        <li><a href="cina.html">CINA™</a></li>
+        <li><a href="services.html">Case Management</a></li>
+        <li><a href="services.html">Records & Chronologies</a></li>
+        <li><a href="services.html">Life Care Support</a></li>
+      </ul></div>
+      <div><h4>For Counsel</h4><ul>
+        <li><a href="attorneys.html">Why attorneys use us</a></li>
+        <li><a href="contact.html">Authorize a case</a></li>
+        <li><a href="contact.html">Request consultation</a></li>
+        <li><a href="blog.html">News &amp; Updates</a></li>
+      </ul></div>
+      <div><h4>Contact</h4><ul>
+        <li><a href="mailto:CaseReview@RevvaNetwork.com">CaseReview@RevvaNetwork.com</a></li>
+        <li><a href="tel:+18887105144">(888) 710-5144</a></li>
+        <li>Houston, TX</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
       <span>© 2026 REVVA Network. All rights reserved.</span>
+      <span>Protecting Outcomes.</span>
     </div>
-  </footer>
-  <script>
-    (function () {
-      var toggle = document.querySelector(".menu-toggle");
-      var panel = document.getElementById("primary-nav");
-      if (!toggle || !panel) return;
-      toggle.addEventListener("click", function () {
-        var open = toggle.getAttribute("aria-expanded") === "true";
-        toggle.setAttribute("aria-expanded", String(!open));
-        toggle.setAttribute("aria-label", open ? "Open menu" : "Close menu");
-        panel.classList.toggle("is-open", !open);
+  </div>
+</footer>
+
+<script>
+(function () {
+  var toggle = document.querySelector(".menu-toggle");
+  var panel = document.getElementById("primary-nav");
+  if (toggle && panel) {
+    toggle.addEventListener("click", function () {
+      var open = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!open));
+      toggle.setAttribute("aria-label", open ? "Open menu" : "Close menu");
+      panel.classList.toggle("is-open", !open);
+    });
+    panel.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open menu");
+        panel.classList.remove("is-open");
       });
-      panel.querySelectorAll("a").forEach(function (link) {
-        link.addEventListener("click", function () {
-          toggle.setAttribute("aria-expanded", "false");
-          toggle.setAttribute("aria-label", "Open menu");
-          panel.classList.remove("is-open");
-        });
-      });
-    })();
-  </script>
+    });
+  }
+  var map = { "index.html": "home", "cina.html": "cina", "services.html": "services", "attorneys.html": "attorneys", "blog.html": "blog", "contact.html": "contact" };
+  var page = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+  var key = map[page];
+  if (key) {
+    document.querySelectorAll("nav [data-nav='" + key + "']").forEach(function (el) { el.classList.add("active"); });
+  }
+})();
+</script>
 </body>
 </html>
